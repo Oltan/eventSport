@@ -22,7 +22,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <h3 className="font-heading text-2xl font-bold uppercase tracking-wider">
-              Atakule <span className="text-accent">EventHall</span>
+              POW<span className="text-accent">GYM</span>
             </h3>
             <p className="mt-4 text-sm leading-relaxed text-gray-400">
               {t('footer.description')}
@@ -94,7 +94,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 border-t border-white/10 pt-8 text-center text-sm text-gray-500">
-          <p>&copy; {new Date().getFullYear()} Atakule EventHall. {t('footer.rights')}</p>
+          <p>&copy; {new Date().getFullYear()} PowGym. {t('footer.rights')}</p>
         </div>
       </Container>
     </footer>

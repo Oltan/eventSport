@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0F172A;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#1E293B;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0F172A;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#0A0A0A;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#111111;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0A0A0A;stop-opacity:1" />
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
-      <stop offset="0%" style="stop-color:#FF4D00;stop-opacity:0.15" />
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FF4D00;stop-opacity:0.08" />
       <stop offset="100%" style="stop-color:#FF4D00;stop-opacity:0" />
     </radialGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg)" />
   <rect width="1920" height="1080" fill="url(#glow)" />
-  <text x="960" y="520" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF" text-anchor="middle" opacity="0.1" letter-spacing="20">ATAKULE EVENTHALL</text>
-  <text x="960" y="600" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#FF4D00" text-anchor="middle" opacity="0.3" letter-spacing="8">SPORTS EVENTS</text>
+  <text x="960" y="520" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="bold" fill="#FFFFFF" text-anchor="middle" opacity="0.05" letter-spacing="30">POWGYM</text>
+  <text x="960" y="600" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FF4D00" text-anchor="middle" opacity="0.15" letter-spacing="12">PRIVATE TRAINING STUDIO</text>
 </svg>

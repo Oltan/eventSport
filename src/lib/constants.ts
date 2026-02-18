@@ -9,13 +9,13 @@ export const NAV_LINKS = [
 ] as const;
 
 export const SOCIAL_LINKS = [
-  { name: 'Instagram', url: 'https://instagram.com/atakuleeventhall', icon: 'instagram' },
-  { name: 'Twitter', url: 'https://twitter.com/atakuleeventhall', icon: 'twitter' },
-  { name: 'YouTube', url: 'https://youtube.com/@atakuleeventhall', icon: 'youtube' },
-  { name: 'Facebook', url: 'https://facebook.com/atakuleeventhall', icon: 'facebook' },
+  { name: 'Instagram', url: 'https://instagram.com/powgym', icon: 'instagram' },
+  { name: 'Twitter', url: 'https://twitter.com/powgym', icon: 'twitter' },
+  { name: 'YouTube', url: 'https://youtube.com/@powgym', icon: 'youtube' },
+  { name: 'Facebook', url: 'https://facebook.com/powgym', icon: 'facebook' },
 ] as const;
 
-export const ATAKULE_COORDS = {
+export const STUDIO_COORDS = {
   lat: 39.8820,
   lng: 32.8597,
 } as const;

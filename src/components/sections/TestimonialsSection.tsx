@@ -36,19 +36,18 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="py-20 md:py-28">
+    <section className="bg-dark py-20 md:py-28">
       <Container>
         <SectionHeading
           badge={t('badge')}
           title={t('title')}
           titleAccent={t('titleAccent')}
+          light
         />
 
         <div className="relative mx-auto max-w-3xl">
-          {/* Quote Icon */}
           <Quote className="mx-auto mb-6 h-12 w-12 text-accent/20" />
 
-          {/* Carousel */}
           <div className="relative min-h-[200px] overflow-hidden">
             <AnimatePresence custom={direction} mode="wait">
               <motion.div
@@ -61,31 +60,28 @@ export default function TestimonialsSection() {
                 transition={{ duration: 0.5, ease: 'easeInOut' }}
                 className="text-center"
               >
-                {/* Stars */}
                 <div className="mb-4 flex justify-center gap-1">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 fill-accent-crossfit text-accent-crossfit" />
+                    <Star key={i} className="h-5 w-5 fill-accent text-accent" />
                   ))}
                 </div>
 
-                {/* Content */}
-                <p className="text-lg leading-relaxed text-text-secondary md:text-xl">
+                <p className="text-lg leading-relaxed text-gray-300 md:text-xl">
                   &ldquo;{t(`${testimonials[current]}.content`)}&rdquo;
                 </p>
 
-                {/* Author */}
                 <div className="mt-6">
-                  <div className="mx-auto mb-3 h-14 w-14 overflow-hidden rounded-full bg-surface">
+                  <div className="mx-auto mb-3 h-14 w-14 overflow-hidden rounded-full border-2 border-accent/20 bg-dark-surface">
                     <img
                       src={`/images/testimonials/${testimonials[current]}.svg`}
                       alt={t(`${testimonials[current]}.name`)}
                       className="h-full w-full object-cover"
                     />
                   </div>
-                  <h4 className="font-subheading font-bold text-text-primary">
+                  <h4 className="font-subheading font-bold text-white">
                     {t(`${testimonials[current]}.name`)}
                   </h4>
-                  <p className="text-sm text-text-secondary">
+                  <p className="text-sm text-gray-500">
                     {t(`${testimonials[current]}.role`)}
                   </p>
                 </div>
@@ -93,11 +89,10 @@ export default function TestimonialsSection() {
             </AnimatePresence>
           </div>
 
-          {/* Navigation */}
           <div className="mt-8 flex items-center justify-center gap-4">
             <button
               onClick={prev}
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-surface text-text-secondary transition-all hover:bg-accent hover:text-white cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 text-gray-400 transition-all hover:bg-accent hover:text-white cursor-pointer"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -111,7 +106,7 @@ export default function TestimonialsSection() {
                     setCurrent(i);
                   }}
                   className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                    i === current ? 'w-8 bg-accent' : 'w-2 bg-gray-300 hover:bg-gray-400'
+                    i === current ? 'w-8 bg-accent' : 'w-2 bg-white/20 hover:bg-white/30'
                   }`}
                 />
               ))}
@@ -119,7 +114,7 @@ export default function TestimonialsSection() {
 
             <button
               onClick={next}
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-surface text-text-secondary transition-all hover:bg-accent hover:text-white cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 text-gray-400 transition-all hover:bg-accent hover:text-white cursor-pointer"
             >
               <ChevronRight className="h-5 w-5" />
             </button>

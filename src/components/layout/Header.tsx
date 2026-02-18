@@ -65,7 +65,7 @@ export default function Header() {
         className={cn(
           'fixed left-0 right-0 top-0 z-50 transition-all duration-500',
           isScrolled
-            ? 'bg-white/95 shadow-lg shadow-black/5 backdrop-blur-md'
+            ? 'bg-dark/95 shadow-lg shadow-black/20 backdrop-blur-md'
             : 'bg-transparent'
         )}
       >
@@ -74,10 +74,10 @@ export default function Header() {
             <span
               className={cn(
                 'font-heading text-xl font-bold uppercase tracking-wider transition-colors duration-300 md:text-2xl',
-                isScrolled ? 'text-text-primary' : 'text-white'
+                'text-white'
               )}
             >
-              Atakule <span className="text-accent">EventHall</span>
+              POW<span className="text-accent">GYM</span>
             </span>
           </a>
 
@@ -91,9 +91,7 @@ export default function Header() {
                   'text-sm font-medium transition-colors duration-300 hover:text-accent',
                   activeSection === link.href.replace('#', '')
                     ? 'text-accent'
-                    : isScrolled
-                      ? 'text-text-secondary'
-                      : 'text-white/80 hover:text-white'
+                    : 'text-white/60 hover:text-white'
                 )}
               >
                 {t(link.labelKey.replace('nav.', ''))}
@@ -102,9 +100,9 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <LanguageSwitcher light={!isScrolled} />
+            <LanguageSwitcher light />
             <Button
-              variant={isScrolled ? 'primary' : 'outline'}
+              variant="primary"
               size="sm"
               href="#contact"
               className="hidden md:inline-flex"
@@ -115,7 +113,7 @@ export default function Header() {
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className={cn(
                 'inline-flex h-10 w-10 items-center justify-center rounded-lg transition-colors lg:hidden cursor-pointer',
-                isScrolled ? 'text-text-primary hover:bg-surface' : 'text-white hover:bg-white/10'
+                'text-white hover:bg-white/10'
               )}
             >
               {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}

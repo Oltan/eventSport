@@ -9,16 +9,16 @@ import SectionHeading from '@/components/ui/SectionHeading';
 
 const galleryItems = [
   { id: '1', src: '/images/gallery/gallery1.svg', category: 'fitness', span: 'md:col-span-2 md:row-span-2' },
-  { id: '2', src: '/images/gallery/gallery2.svg', category: 'crossfit', span: '' },
-  { id: '3', src: '/images/gallery/gallery3.svg', category: 'yoga', span: '' },
-  { id: '4', src: '/images/gallery/gallery4.svg', category: 'venue', span: '' },
-  { id: '5', src: '/images/gallery/gallery5.svg', category: 'fitness', span: '' },
-  { id: '6', src: '/images/gallery/gallery6.svg', category: 'crossfit', span: 'md:col-span-2' },
-  { id: '7', src: '/images/gallery/gallery7.svg', category: 'yoga', span: '' },
-  { id: '8', src: '/images/gallery/gallery8.svg', category: 'venue', span: '' },
+  { id: '2', src: '/images/gallery/gallery2.svg', category: 'pilates', span: '' },
+  { id: '3', src: '/images/gallery/gallery3.svg', category: 'studio', span: '' },
+  { id: '4', src: '/images/gallery/gallery4.svg', category: 'fitness', span: '' },
+  { id: '5', src: '/images/gallery/gallery5.svg', category: 'pilates', span: '' },
+  { id: '6', src: '/images/gallery/gallery6.svg', category: 'studio', span: 'md:col-span-2' },
+  { id: '7', src: '/images/gallery/gallery7.svg', category: 'fitness', span: '' },
+  { id: '8', src: '/images/gallery/gallery8.svg', category: 'pilates', span: '' },
 ];
 
-const categories = ['all', 'fitness', 'crossfit', 'yoga', 'venue'] as const;
+const categories = ['all', 'fitness', 'pilates', 'studio'] as const;
 
 export default function GallerySection() {
   const t = useTranslations('gallery');
@@ -29,12 +29,13 @@ export default function GallerySection() {
     : galleryItems.filter((item) => item.category === activeCategory);
 
   return (
-    <section id="gallery" className="bg-surface py-20 md:py-28">
+    <section id="gallery" className="bg-dark-light py-20 md:py-28">
       <Container>
         <SectionHeading
           badge={t('badge')}
           title={t('title')}
           titleAccent={t('titleAccent')}
+          light
         />
 
         {/* Filter Tabs */}
@@ -46,7 +47,7 @@ export default function GallerySection() {
               className={`rounded-full px-5 py-2 text-sm font-medium transition-all duration-300 cursor-pointer ${
                 activeCategory === cat
                   ? 'bg-accent text-white shadow-lg shadow-accent/25'
-                  : 'bg-white text-text-secondary hover:bg-gray-100'
+                  : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white'
               }`}
             >
               {t(cat)}
@@ -65,9 +66,9 @@ export default function GallerySection() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.8 }}
                 transition={{ duration: 0.4 }}
-                className={`group relative cursor-pointer overflow-hidden rounded-xl ${item.span}`}
+                className={`group relative cursor-pointer overflow-hidden rounded-xl border border-white/5 ${item.span}`}
               >
-                <div className="aspect-square bg-gray-200">
+                <div className="aspect-square bg-dark-surface">
                   <img
                     src={item.src}
                     alt={`Gallery ${item.id}`}
@@ -75,7 +76,6 @@ export default function GallerySection() {
                     loading="lazy"
                   />
                 </div>
-                {/* Hover Overlay */}
                 <div className="absolute inset-0 flex items-center justify-center bg-accent/0 transition-all duration-300 group-hover:bg-accent/40">
                   <ZoomIn className="h-8 w-8 text-white opacity-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100 scale-50" />
                 </div>

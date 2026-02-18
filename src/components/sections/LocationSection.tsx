@@ -6,13 +6,12 @@ import { MapPin, Phone, Mail, Clock, ExternalLink } from 'lucide-react';
 import Container from '@/components/ui/Container';
 import SectionHeading from '@/components/ui/SectionHeading';
 import ScrollReveal from '@/components/ui/ScrollReveal';
-import { ATAKULE_COORDS } from '@/lib/constants';
 
 const MapComponent = dynamic(() => import('./MapComponent'), {
   ssr: false,
   loading: () => (
-    <div className="flex h-full items-center justify-center bg-surface rounded-2xl">
-      <div className="text-text-secondary">Harita yükleniyor...</div>
+    <div className="flex h-full items-center justify-center rounded-2xl bg-dark-surface">
+      <div className="text-gray-500">Harita yükleniyor...</div>
     </div>
   ),
 });
@@ -28,48 +27,47 @@ export default function LocationSection() {
   const t = useTranslations('location');
 
   return (
-    <section id="location" className="py-20 md:py-28">
+    <section id="location" className="bg-dark-light py-20 md:py-28">
       <Container>
         <SectionHeading
           badge={t('badge')}
           title={t('title')}
           titleAccent={t('titleAccent')}
+          light
         />
 
         <div className="grid gap-10 lg:grid-cols-2">
-          {/* Map */}
           <ScrollReveal>
-            <div className="h-[400px] overflow-hidden rounded-2xl shadow-lg lg:h-full lg:min-h-[400px]">
+            <div className="h-[400px] overflow-hidden rounded-2xl border border-white/5 shadow-lg lg:h-full lg:min-h-[400px]">
               <MapComponent />
             </div>
           </ScrollReveal>
 
-          {/* Info */}
           <ScrollReveal delay={0.2}>
             <div className="flex flex-col justify-center">
-              <h3 className="font-heading text-2xl font-bold uppercase text-text-primary">
-                Atakule EventHall
+              <h3 className="font-heading text-2xl font-bold uppercase text-white">
+                PowGym Studio
               </h3>
-              <p className="mt-2 text-text-secondary">{t('address')}</p>
+              <p className="mt-2 text-gray-400">{t('address')}</p>
 
               <div className="mt-8 space-y-4">
                 {contactInfo.map((item) => (
                   <div key={item.labelKey} className="flex items-start gap-4">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent/10">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-accent/10">
                       <item.icon className="h-5 w-5 text-accent" />
                     </div>
                     <div className="pt-2">
-                      <p className="text-text-primary">{t(item.labelKey)}</p>
+                      <p className="text-gray-300">{t(item.labelKey)}</p>
                     </div>
                   </div>
                 ))}
               </div>
 
               <a
-                href={`https://www.google.com/maps/dir/?api=1&destination=${ATAKULE_COORDS.lat},${ATAKULE_COORDS.lng}`}
+                href="https://www.google.com/maps/dir/?api=1&destination=39.8820,32.8597"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-subheading font-semibold text-white transition-all hover:bg-accent/90 hover:scale-105 w-fit"
+                className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-accent px-6 py-3 font-subheading font-semibold text-white transition-all hover:bg-accent/90 hover:scale-105"
               >
                 {t('directions')}
                 <ExternalLink className="h-4 w-4" />

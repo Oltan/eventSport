@@ -3,14 +3,15 @@
 @theme inline {
   --color-background: #FFFFFF;
   --color-surface: #F8FAFB;
+  --color-surface-warm: #FBF8F4;
   --color-text-primary: #0F172A;
   --color-text-secondary: #475569;
   --color-accent: #FF4D00;
   --color-accent-fitness: #FF4D00;
-  --color-accent-crossfit: #EAB308;
-  --color-accent-yoga: #6366F1;
-  --color-dark: #0F172A;
-  --color-dark-light: #1E293B;
+  --color-accent-pilates: #C084FC;
+  --color-dark: #0A0A0A;
+  --color-dark-light: #141414;
+  --color-dark-surface: #1A1A1A;
 
   --font-heading: var(--font-oswald);
   --font-subheading: var(--font-montserrat);
@@ -33,11 +34,11 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-surface);
+  background: #0A0A0A;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-text-secondary);
+  background: #333;
   border-radius: 4px;
 }
 

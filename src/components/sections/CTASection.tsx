@@ -20,9 +20,9 @@ export default function CTASection() {
 
   return (
     <section id="contact" className="relative overflow-hidden bg-dark py-20 md:py-28">
-      {/* Gradient decoration */}
-      <div className="absolute -left-40 top-0 h-80 w-80 rounded-full bg-accent/10 blur-3xl" />
-      <div className="absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-accent-yoga/10 blur-3xl" />
+      {/* Gradient decorations */}
+      <div className="absolute -left-40 top-0 h-80 w-80 rounded-full bg-accent/5 blur-3xl" />
+      <div className="absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-accent-pilates/5 blur-3xl" />
 
       <Container className="relative z-10">
         <SectionHeading
@@ -46,29 +46,28 @@ export default function CTASection() {
               type="text"
               placeholder={t('name')}
               required
-              className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-white placeholder-gray-400 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none"
+              className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-white placeholder-gray-500 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none"
             />
             <div className="grid gap-4 sm:grid-cols-2">
               <input
                 type="email"
                 placeholder={t('email')}
                 required
-                className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-white placeholder-gray-400 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none"
+                className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-white placeholder-gray-500 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none"
               />
               <input
                 type="tel"
                 placeholder={t('phone')}
-                className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-white placeholder-gray-400 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none"
+                className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-white placeholder-gray-500 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none"
               />
             </div>
             <select
               required
-              className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-gray-400 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none cursor-pointer"
+              className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-gray-500 backdrop-blur-sm transition-colors focus:border-accent focus:outline-none cursor-pointer"
             >
               <option value="">{t('programSelect')}</option>
               <option value="fitness">Fitness</option>
-              <option value="crossfit">CrossFit</option>
-              <option value="yoga">Yoga</option>
+              <option value="pilates">Pilates</option>
             </select>
           </div>
 
@@ -77,7 +76,7 @@ export default function CTASection() {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             disabled={submitted}
-            className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-8 py-4 font-subheading text-lg font-bold text-white shadow-lg shadow-accent/30 transition-all hover:bg-accent/90 disabled:opacity-70 cursor-pointer"
+            className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-8 py-4 font-subheading text-lg font-bold text-white shadow-lg shadow-accent/20 transition-all hover:bg-accent/90 disabled:opacity-70 cursor-pointer"
           >
             {submitted ? (
               <>

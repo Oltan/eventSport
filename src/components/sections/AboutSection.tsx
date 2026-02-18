@@ -2,23 +2,23 @@
 
 import { useTranslations } from 'next-intl';
 import { motion } from 'motion/react';
-import { Users, Dumbbell, Building2 } from 'lucide-react';
+import { User, Award, CalendarClock } from 'lucide-react';
 import Container from '@/components/ui/Container';
 import SectionHeading from '@/components/ui/SectionHeading';
 import ScrollReveal from '@/components/ui/ScrollReveal';
 import { staggerContainer, fadeInUp } from '@/lib/animations';
 
 const features = [
-  { icon: Users, titleKey: 'feature1Title', descKey: 'feature1Desc', color: 'text-accent-fitness' },
-  { icon: Dumbbell, titleKey: 'feature2Title', descKey: 'feature2Desc', color: 'text-accent-crossfit' },
-  { icon: Building2, titleKey: 'feature3Title', descKey: 'feature3Desc', color: 'text-accent-yoga' },
+  { icon: User, titleKey: 'feature1Title', descKey: 'feature1Desc', color: 'text-accent' },
+  { icon: Award, titleKey: 'feature2Title', descKey: 'feature2Desc', color: 'text-accent-pilates' },
+  { icon: CalendarClock, titleKey: 'feature3Title', descKey: 'feature3Desc', color: 'text-accent' },
 ];
 
 export default function AboutSection() {
   const t = useTranslations('about');
 
   return (
-    <section id="about" className="py-20 md:py-28">
+    <section id="about" className="bg-dark py-20 md:py-28">
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           {/* Text */}
@@ -28,14 +28,15 @@ export default function AboutSection() {
               title={t('title')}
               titleAccent={t('titleAccent')}
               centered={false}
+              light
             />
             <ScrollReveal>
-              <p className="text-lg leading-relaxed text-text-secondary">
+              <p className="text-lg leading-relaxed text-gray-400">
                 {t('description')}
               </p>
             </ScrollReveal>
             <ScrollReveal delay={0.1}>
-              <p className="mt-4 text-text-secondary">
+              <p className="mt-4 text-gray-500">
                 {t('mission')}
               </p>
             </ScrollReveal>
@@ -49,11 +50,13 @@ export default function AboutSection() {
             >
               {features.map((feature) => (
                 <motion.div key={feature.titleKey} variants={fadeInUp} className="text-center sm:text-left">
-                  <feature.icon className={`mx-auto h-8 w-8 sm:mx-0 ${feature.color}`} />
-                  <h3 className="mt-3 font-subheading text-sm font-bold uppercase tracking-wider text-text-primary">
+                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-white/5 sm:mx-0">
+                    <feature.icon className={`h-6 w-6 ${feature.color}`} />
+                  </div>
+                  <h3 className="mt-3 font-subheading text-sm font-bold uppercase tracking-wider text-white">
                     {t(feature.titleKey)}
                   </h3>
-                  <p className="mt-1 text-sm text-text-secondary">{t(feature.descKey)}</p>
+                  <p className="mt-1 text-sm text-gray-500">{t(feature.descKey)}</p>
                 </motion.div>
               ))}
             </motion.div>
@@ -62,15 +65,14 @@ export default function AboutSection() {
           {/* Image */}
           <ScrollReveal>
             <div className="relative">
-              <div className="aspect-[4/5] overflow-hidden rounded-2xl bg-surface">
+              <div className="aspect-[4/5] overflow-hidden rounded-2xl bg-dark-surface">
                 <img
-                  src="/images/venue/atakule-venue.svg"
-                  alt="Atakule EventHall"
+                  src="/images/venue/studio.svg"
+                  alt="PowGym Studio"
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
               </div>
-              {/* Decorative accent */}
               <div className="absolute -bottom-4 -right-4 -z-10 h-full w-full rounded-2xl bg-accent/10" />
             </div>
           </ScrollReveal>

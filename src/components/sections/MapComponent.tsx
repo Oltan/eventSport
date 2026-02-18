@@ -3,9 +3,8 @@
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { ATAKULE_COORDS } from '@/lib/constants';
+import { STUDIO_COORDS } from '@/lib/constants';
 
-// Fix leaflet default marker icon
 const icon = L.icon({
   iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
   iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
@@ -19,7 +18,7 @@ const icon = L.icon({
 export default function MapComponent() {
   return (
     <MapContainer
-      center={[ATAKULE_COORDS.lat, ATAKULE_COORDS.lng]}
+      center={[STUDIO_COORDS.lat, STUDIO_COORDS.lng]}
       zoom={15}
       scrollWheelZoom={false}
       className="h-full w-full"
@@ -28,9 +27,9 @@ export default function MapComponent() {
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
-      <Marker position={[ATAKULE_COORDS.lat, ATAKULE_COORDS.lng]} icon={icon}>
+      <Marker position={[STUDIO_COORDS.lat, STUDIO_COORDS.lng]} icon={icon}>
         <Popup>
-          <strong>Atakule EventHall</strong>
+          <strong>PowGym Studio</strong>
           <br />
           Çankaya, Ankara
         </Popup>

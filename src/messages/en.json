@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Atakule EventHall | Sports Events",
-    "description": "Fitness, CrossFit and Yoga classes at Ankara Atakule EventHall. A unique sports experience with professional trainers."
+    "title": "PowGym | Private Training Studio",
+    "description": "One-on-one private fitness and pilates sessions. Personalized programs, professional trainers."
   },
   "nav": {
     "about": "About",
@@ -11,67 +11,67 @@
     "gallery": "Gallery",
     "location": "Location",
     "contact": "Contact",
-    "register": "Register"
+    "register": "Free Trial"
   },
   "hero": {
-    "title": "GET INTO",
-    "titleAccent": "ACTION",
-    "subtitle": "Discover the fitness, crossfit and yoga experience at Atakule EventHall in the heart of Ankara.",
+    "title": "DISCOVER",
+    "titleAccent": "YOUR POWER",
+    "subtitle": "Private one-on-one fitness and pilates programs designed just for you. Your goals, your pace, your trainer.",
     "cta": "Explore Programs",
-    "ctaSecondary": "Register Now",
-    "scrollDown": "Scroll Down"
+    "ctaSecondary": "Book Free Trial",
+    "scrollDown": "Discover"
   },
   "about": {
-    "badge": "About Us",
-    "title": "Sports, Energy and",
-    "titleAccent": "Passion",
-    "description": "Atakule EventHall offers a unique sports experience in Ankara's iconic landmark. Transform your body and mind with fitness, crossfit and yoga sessions guided by our professional trainers.",
-    "mission": "Our mission is to make sports an accessible and enjoyable experience for everyone. In the unique atmosphere of Atakule, we offer programs suitable for participants of all levels.",
-    "feature1Title": "Professional Team",
-    "feature1Desc": "Expert, certified trainers in their field",
-    "feature2Title": "Modern Equipment",
-    "feature2Desc": "State-of-the-art sports equipment and gear",
-    "feature3Title": "Unique Venue",
-    "feature3Desc": "Sports with a panoramic view of Ankara"
+    "badge": "About PowGym",
+    "title": "Training",
+    "titleAccent": "Made Personal",
+    "description": "PowGym is a boutique studio offering private one-on-one fitness and pilates training. No group classes — every session is exclusively between you and your trainer.",
+    "mission": "Our goal is to provide every individual with a scientifically-based, sustainable training experience tailored to their body. Whether your goal is weight loss, muscle building, or flexibility — the program is shaped entirely for you.",
+    "feature1Title": "Private Sessions",
+    "feature1Desc": "Every session is dedicated exclusively to you",
+    "feature2Title": "Expert Trainers",
+    "feature2Desc": "Certified, experienced personal trainers",
+    "feature3Title": "Flexible Scheduling",
+    "feature3Desc": "Appointment system that fits your schedule"
   },
   "stats": {
     "programs": "Programs",
-    "programsPlus": "3+",
+    "programsValue": "2",
     "trainers": "Trainers",
-    "trainersPlus": "10+",
-    "participants": "Participants",
-    "participantsPlus": "500+",
-    "venue": "Venue",
-    "venueCount": "1"
+    "trainersValue": "6",
+    "clients": "Active Members",
+    "clientsValue": "200+",
+    "satisfaction": "Satisfaction",
+    "satisfactionValue": "98%"
   },
   "programs": {
     "badge": "Programs",
-    "title": "Find the Right Program",
-    "titleAccent": "For You",
+    "title": "Two Worlds,",
+    "titleAccent": "One Studio",
     "fitness": {
       "title": "Fitness",
-      "description": "Fitness programs tailored to your personal goals with professional trainers. Strength, endurance and flexibility combined.",
-      "duration": "60 min",
-      "level": "All Levels"
+      "tagline": "Build Your Strength",
+      "description": "Focus on your goals with private one-on-one fitness training. Strength, conditioning, functional training and body sculpting — a program designed entirely for you.",
+      "duration": "50 min",
+      "level": "All Levels",
+      "features": "Strength • Conditioning • HIIT • Functional"
     },
-    "crossfit": {
-      "title": "CrossFit",
-      "description": "Push your limits with high-intensity, functional training. Boost your motivation with group energy.",
-      "duration": "45 min",
-      "level": "Intermediate-Advanced"
+    "pilates": {
+      "title": "Pilates",
+      "tagline": "Balance Your Body",
+      "description": "Build core strength, improve flexibility, and correct your posture with private reformer and mat pilates sessions. Suitable from rehabilitation to advanced level.",
+      "duration": "55 min",
+      "level": "All Levels",
+      "features": "Reformer • Mat • Core • Flexibility"
     },
-    "yoga": {
-      "title": "Yoga",
-      "description": "Balance your body and mind. Find your inner peace with breathing techniques and flow sequences.",
-      "duration": "75 min",
-      "level": "All Levels"
-    },
-    "learnMore": "Learn More"
+    "learnMore": "Learn More",
+    "bookNow": "Book Now"
   },
   "schedule": {
     "badge": "Schedule",
-    "title": "Weekly Class",
-    "titleAccent": "Schedule",
+    "title": "Appointment",
+    "titleAccent": "Hours",
+    "description": "As these are private sessions, times are flexible. Below you can see available time slots.",
     "monday": "Monday",
     "tuesday": "Tuesday",
     "wednesday": "Wednesday",
@@ -82,90 +82,90 @@
     "time": "Time",
     "program": "Program",
     "trainer": "Trainer",
-    "noClass": "No class"
+    "available": "Available",
+    "booked": "Booked"
   },
   "trainers": {
     "badge": "Trainers",
-    "title": "Our Expert",
-    "titleAccent": "Team",
+    "title": "Your Personal",
+    "titleAccent": "Trainers",
     "trainer1": {
-      "name": "Ahmet Yılmaz",
-      "title": "Fitness Expert",
-      "specialty": "Strength & Conditioning"
+      "name": "Emre Karaca",
+      "title": "Head Fitness Trainer",
+      "specialty": "Strength & Bodybuilding"
     },
     "trainer2": {
-      "name": "Elif Demir",
-      "title": "CrossFit Coach",
-      "specialty": "Functional Training"
+      "name": "Selin Aydın",
+      "title": "Pilates Instructor",
+      "specialty": "Reformer & Mat Pilates"
     },
     "trainer3": {
-      "name": "Zeynep Kaya",
-      "title": "Yoga Instructor",
-      "specialty": "Vinyasa & Hatha"
+      "name": "Oğuz Demir",
+      "title": "Fitness Trainer",
+      "specialty": "Functional & HIIT"
     },
     "trainer4": {
-      "name": "Burak Çelik",
-      "title": "Fitness Coach",
-      "specialty": "HIIT & Cardio"
+      "name": "Deniz Yıldız",
+      "title": "Pilates Instructor",
+      "specialty": "Clinical Pilates & Rehab"
     }
   },
   "gallery": {
     "badge": "Gallery",
-    "title": "Moments from",
-    "titleAccent": "Our Events",
+    "title": "Inside",
+    "titleAccent": "Our Studio",
     "all": "All",
     "fitness": "Fitness",
-    "crossfit": "CrossFit",
-    "yoga": "Yoga",
-    "venue": "Venue"
+    "pilates": "Pilates",
+    "studio": "Studio"
   },
   "testimonials": {
     "badge": "Testimonials",
     "title": "What Our",
-    "titleAccent": "Participants Say",
+    "titleAccent": "Members Say",
     "testimonial1": {
-      "name": "Merve Aksoy",
-      "role": "Fitness Participant",
-      "content": "The fitness sessions at Atakule EventHall changed my life. With professional trainers and an amazing venue, my perspective on sports completely transformed."
+      "name": "Aylin Koç",
+      "role": "Fitness Member • 8 months",
+      "content": "I used to get lost in group classes, but training one-on-one at PowGym is a completely different experience. I've exceeded my goals in 8 months. My trainer tracks every detail."
     },
     "testimonial2": {
-      "name": "Can Özkan",
-      "role": "CrossFit Participant",
-      "content": "CrossFit training strengthened me both physically and mentally. The group energy is incredibly motivating."
+      "name": "Mert Şahin",
+      "role": "Fitness Member • 1 year",
+      "content": "As a desk worker, my back and lower back pain was unbearable. With a personalized fitness program, both my pain disappeared and I got back in shape."
     },
     "testimonial3": {
-      "name": "Ayşe Türk",
-      "role": "Yoga Participant",
-      "content": "Doing yoga with Atakule's view is a different experience. You find inner peace and body balance at the same time."
+      "name": "Elif Arslan",
+      "role": "Pilates Member • 6 months",
+      "content": "My posture completely changed with reformer pilates. Since it's a private session, my instructor corrects every movement — impossible in a group class."
     }
   },
   "location": {
     "badge": "Location",
-    "title": "Find",
+    "title": "Visit",
     "titleAccent": "Us",
-    "address": "Atakule, Çankaya, Ankara",
-    "fullAddress": "Atakule Mall, Çankaya/Ankara, Turkey",
+    "address": "Çankaya, Ankara",
+    "fullAddress": "Çankaya/Ankara, Turkey",
     "phone": "+90 312 XXX XX XX",
-    "email": "info@atakuleeventhall.com",
-    "hours": "Every day 07:00 - 22:00",
+    "email": "info@powgym.com",
+    "hours": "Weekdays 07:00 - 22:00 • Saturday 09:00 - 18:00",
     "directions": "Get Directions"
   },
   "cta": {
-    "title": "Ready to Get",
-    "titleAccent": "Into Action?",
-    "description": "Your first class is free! Register now and experience Atakule EventHall.",
-    "button": "Register Now",
+    "title": "Your First Session",
+    "titleAccent": "Is On Us!",
+    "description": "Experience the PowGym difference with a free trial session. Let's find the right program for you together.",
+    "button": "Book Free Trial",
     "name": "Full Name",
     "email": "Email",
     "phone": "Phone",
     "programSelect": "Select Program",
-    "submit": "Submit",
-    "success": "Registration received! We will contact you shortly."
+    "submit": "Book Appointment",
+    "success": "Request received! We'll contact you shortly."
   },
   "footer": {
-    "description": "Professional sports experience at Ankara Atakule EventHall.",
+    "description": "Private one-on-one fitness and pilates sessions. Your goals, your program.",
     "quickLinks": "Quick Links",
-    "contactInfo": "Contact Info",
+    "contactInfo": "Contact",
     "followUs": "Follow Us",
     "rights": "All rights reserved."
   }

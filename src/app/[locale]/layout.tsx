@@ -35,16 +35,16 @@ export async function generateMetadata({
 
   return {
     title: isTr
-      ? 'Atakule EventHall | Spor Etkinlikleri'
-      : 'Atakule EventHall | Sports Events',
+      ? 'PowGym | Özel Ders Stüdyosu'
+      : 'PowGym | Private Training Studio',
     description: isTr
-      ? "Ankara Atakule EventHall'da Fitness, CrossFit ve Yoga dersleri."
-      : 'Fitness, CrossFit and Yoga classes at Ankara Atakule EventHall.',
+      ? 'Birebir özel fitness ve pilates dersleri. Kişiye özel programlar.'
+      : 'One-on-one private fitness and pilates sessions. Personalized programs.',
     openGraph: {
-      title: 'Atakule EventHall',
+      title: 'PowGym',
       description: isTr
-        ? 'Spor etkinlikleri için benzersiz mekan'
-        : 'A unique venue for sports events',
+        ? 'Birebir özel fitness ve pilates stüdyosu'
+        : 'Private one-on-one fitness and pilates studio',
       type: 'website',
     },
   };
