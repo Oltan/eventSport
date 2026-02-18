@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "title": "Atakule EventHall | Spor Etkinlikleri",
+    "description": "Ankara Atakule EventHall'da Fitness, CrossFit ve Yoga dersleri. Profesyonel eğitmenler eşliğinde benzersiz spor deneyimi."
+  },
+  "nav": {
+    "about": "Hakkımızda",
+    "programs": "Programlar",
+    "schedule": "Takvim",
+    "trainers": "Eğitmenler",
+    "gallery": "Galeri",
+    "location": "Konum",
+    "contact": "İletişim",
+    "register": "Kayıt Ol"
+  },
+  "hero": {
+    "title": "HAREKETE",
+    "titleAccent": "GEÇ",
+    "subtitle": "Ankara'nın kalbinde, Atakule EventHall'da fitness, crossfit ve yoga deneyimini keşfet.",
+    "cta": "Programları Keşfet",
+    "ctaSecondary": "Kayıt Ol",
+    "scrollDown": "Aşağı Kaydır"
+  },
+  "about": {
+    "badge": "Hakkımızda",
+    "title": "Spor, Enerji ve",
+    "titleAccent": "Tutku",
+    "description": "Atakule EventHall, Ankara'nın simge yapısında benzersiz bir spor deneyimi sunuyor. Profesyonel eğitmenlerimiz eşliğinde fitness, crossfit ve yoga seanslarıyla bedeninizi ve zihninizi dönüştürün.",
+    "mission": "Misyonumuz, sporu herkes için erişilebilir ve keyifli bir deneyime dönüştürmektir. Atakule'nin eşsiz atmosferinde, her seviyeden katılımcıya uygun programlar sunuyoruz.",
+    "feature1Title": "Profesyonel Ekip",
+    "feature1Desc": "Alanında uzman, sertifikalı eğitmenler",
+    "feature2Title": "Modern Ekipman",
+    "feature2Desc": "Son teknoloji spor aletleri ve ekipmanları",
+    "feature3Title": "Eşsiz Mekan",
+    "feature3Desc": "Ankara'nın panoramik manzarasında spor"
+  },
+  "stats": {
+    "programs": "Program",
+    "programsPlus": "3+",
+    "trainers": "Eğitmen",
+    "trainersPlus": "10+",
+    "participants": "Katılımcı",
+    "participantsPlus": "500+",
+    "venue": "Mekan",
+    "venueCount": "1"
+  },
+  "programs": {
+    "badge": "Programlar",
+    "title": "Sana Uygun Programı",
+    "titleAccent": "Bul",
+    "fitness": {
+      "title": "Fitness",
+      "description": "Kişisel hedeflerinize uygun, profesyonel eğitmenler eşliğinde fitness programları. Güç, dayanıklılık ve esneklik bir arada.",
+      "duration": "60 dk",
+      "level": "Tüm Seviyeler"
+    },
+    "crossfit": {
+      "title": "CrossFit",
+      "description": "Yüksek yoğunluklu, fonksiyonel antrenmanlarla sınırlarınızı zorlayın. Grup enerjisiyle motivasyonunuzu artırın.",
+      "duration": "45 dk",
+      "level": "Orta-İleri"
+    },
+    "yoga": {
+      "title": "Yoga",
+      "description": "Bedeninizi ve zihninizi dengeye kavuşturun. Nefes teknikleri ve akış serilerle iç huzurunuzu bulun.",
+      "duration": "75 dk",
+      "level": "Tüm Seviyeler"
+    },
+    "learnMore": "Detaylı Bilgi"
+  },
+  "schedule": {
+    "badge": "Takvim",
+    "title": "Haftalık Ders",
+    "titleAccent": "Programı",
+    "monday": "Pazartesi",
+    "tuesday": "Salı",
+    "wednesday": "Çarşamba",
+    "thursday": "Perşembe",
+    "friday": "Cuma",
+    "saturday": "Cumartesi",
+    "sunday": "Pazar",
+    "time": "Saat",
+    "program": "Program",
+    "trainer": "Eğitmen",
+    "noClass": "Ders yok"
+  },
+  "trainers": {
+    "badge": "Eğitmenler",
+    "title": "Uzman",
+    "titleAccent": "Kadromuz",
+    "trainer1": {
+      "name": "Ahmet Yılmaz",
+      "title": "Fitness Uzmanı",
+      "specialty": "Kuvvet & Kondisyon"
+    },
+    "trainer2": {
+      "name": "Elif Demir",
+      "title": "CrossFit Koçu",
+      "specialty": "Fonksiyonel Antrenman"
+    },
+    "trainer3": {
+      "name": "Zeynep Kaya",
+      "title": "Yoga Eğitmeni",
+      "specialty": "Vinyasa & Hatha"
+    },
+    "trainer4": {
+      "name": "Burak Çelik",
+      "title": "Fitness Koçu",
+      "specialty": "HIIT & Kardiyo"
+    }
+  },
+  "gallery": {
+    "badge": "Galeri",
+    "title": "Anlarımızdan",
+    "titleAccent": "Kareler",
+    "all": "Tümü",
+    "fitness": "Fitness",
+    "crossfit": "CrossFit",
+    "yoga": "Yoga",
+    "venue": "Mekan"
+  },
+  "testimonials": {
+    "badge": "Yorumlar",
+    "title": "Katılımcılarımız",
+    "titleAccent": "Ne Diyor?",
+    "testimonial1": {
+      "name": "Merve Aksoy",
+      "role": "Fitness Katılımcısı",
+      "content": "Atakule EventHall'daki fitness seansları hayatımı değiştirdi. Profesyonel eğitmenler ve muhteşem mekan ile spora olan bakış açım tamamen değişti."
+    },
+    "testimonial2": {
+      "name": "Can Özkan",
+      "role": "CrossFit Katılımcısı",
+      "content": "CrossFit antrenmanları beni hem fiziksel hem mental olarak güçlendirdi. Grup enerjisi inanılmaz motive edici."
+    },
+    "testimonial3": {
+      "name": "Ayşe Türk",
+      "role": "Yoga Katılımcısı",
+      "content": "Atakule'nin manzarasında yoga yapmak başka bir deneyim. İç huzuru ve bedeni dengeyi aynı anda buluyorsunuz."
+    }
+  },
+  "location": {
+    "badge": "Konum",
+    "title": "Bizi",
+    "titleAccent": "Bulun",
+    "address": "Atakule, Çankaya, Ankara",
+    "fullAddress": "Atakule AVM, Çankaya/Ankara, Türkiye",
+    "phone": "+90 312 XXX XX XX",
+    "email": "info@atakuleeventhall.com",
+    "hours": "Her gün 07:00 - 22:00",
+    "directions": "Yol Tarifi Al"
+  },
+  "cta": {
+    "title": "Harekete Geçmeye",
+    "titleAccent": "Hazır mısın?",
+    "description": "İlk dersin ücretsiz! Hemen kayıt ol ve Atakule EventHall deneyimini yaşa.",
+    "button": "Hemen Kayıt Ol",
+    "name": "Ad Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "programSelect": "Program Seçin",
+    "submit": "Gönder",
+    "success": "Kaydınız alındı! En kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "footer": {
+    "description": "Ankara Atakule EventHall'da profesyonel spor deneyimi.",
+    "quickLinks": "Hızlı Linkler",
+    "contactInfo": "İletişim Bilgileri",
+    "followUs": "Bizi Takip Edin",
+    "rights": "Tüm hakları saklıdır."
+  }
+}
